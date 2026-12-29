@@ -1,0 +1,23 @@
+{
+  "base": "DIETA_FACIL_ANDROID_1_0_1_NAVEGACION_CORREGIDA_PARA_COMPILAR.zip",
+  "apk_base": "DietaFacil_1_0_1_PANELES_PRUEBAS.apk",
+  "web_iguales": 86,
+  "web_total": 88,
+  "apk_web_iguales": 86,
+  "modificados": [
+    "01_COMPILAR_APK.cmd",
+    "LEEME_PRIMERO.md",
+    "app/build.gradle",
+    "app/src/main/assets/www/assets/android_host.css",
+    "app/src/main/assets/www/assets/android_paneles.css"
+  ],
+  "css_errores": {
+    "android_host.css": [],
+    "android_paneles.css": []
+  },
+  "baterias_regresion": 12,
+  "navegacion_simulada": 11,
+  "puente_simulado": 7,
+  "render": "bloqueado por administrador",
+  "compilacion_android": "no realizada; SDK no disponible"
+}

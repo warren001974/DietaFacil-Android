@@ -1,0 +1,17 @@
+{
+  "base": "Android 1.0.0 paneles",
+  "recursos_web_intactos": 84,
+  "recursos_web_modificados": [
+    "android_paneles.js",
+    "aplicacion.js",
+    "assets/android_paneles.css",
+    "puente.js"
+  ],
+  "motor_intacto": true,
+  "motor_sha256": "b80c966d716b7ee4f6d670f246fb0269020e2e2051df474c3cb8ed62f6b12fe5",
+  "identificador": "es.dietafacil.paneles",
+  "versionCode": 2,
+  "pruebas_menu": 11,
+  "pruebas_puente": 7,
+  "render_real": "pendiente; Chromium ERR_BLOCKED_BY_ADMINISTRATOR"
+}

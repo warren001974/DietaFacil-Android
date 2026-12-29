@@ -1,0 +1,17 @@
+/* Android host, preserves Windows' transitions and modal protocol. */
+#modalLayer{padding:0;backdrop-filter:none}#modalFrame{width:100%;height:100%;border-radius:0}#notif{left:10px;right:10px;bottom:10px;max-width:none;font-size:14px}#printLayer{padding:0}#printLayer .panel{height:100%;max-height:none;border-radius:0}#printLayer .topbar{padding:9px;gap:6px}#printLayer .topbar strong{flex:1 1 100%;font-size:17px}#printLayer .topbar label{flex:1 1 100%}#printLayer .topbar input{max-width:65%;min-width:0}#printLayer .topbar button{font-size:13px;padding:8px 12px}#ask,#saveOptions{padding:12px}#ask .panel,#saveOptions .panel{max-height:90%;overflow:auto}#ask h2{font-size:22px;padding:14px}#ask p{padding:14px}#ask .actions{padding:10px;flex-wrap:wrap}#navigationWait,#busy{background-position:66% center}#navigationWait .nav-card,#busy .wait-card{max-width:100%}
+
+/* 1.0.2 — coherencia visual en avisos y transiciones del contenedor. */
+@media screen {
+ body{font-family:system-ui,-apple-system,'Roboto','Segoe UI',Arial,sans-serif}
+ #navigationWait .nav-card,#busy .wait-card{background:#fffefaed;border:1px solid #d7ddcf;border-radius:22px;box-shadow:0 10px 32px #183c3020;padding:24px}
+ #navigationWait strong,#busy strong{font-family:system-ui,-apple-system,'Roboto','Segoe UI',Arial,sans-serif;font-size:clamp(24px,6vw,34px);line-height:1.2;letter-spacing:-.5px}
+ #navigationWait small,#busy small{font-size:15px;line-height:1.5}
+ #ask .panel,#saveOptions .panel{border:1px solid #d7ddcf;border-radius:18px;background:#fffefa;box-shadow:0 12px 40px #143c3040}
+ #ask h2,#saveOptions h2{font:650 22px/1.2 system-ui,-apple-system,'Roboto','Segoe UI',Arial,sans-serif}
+ #ask h2{background:#205b42;color:#fff}
+ #ask button,#saveOptions button,#printLayer button{font:600 14px/1.2 system-ui,-apple-system,'Roboto','Segoe UI',Arial,sans-serif;min-height:44px;white-space:normal;border-radius:11px;border-color:#c5d4c0;background:#fffefa;color:#205b42}
+ #ask button.primary,#saveOptions button.primary,#printLayer button.primary{background:#205b42;border-color:#205b42;color:#fff}
+ #printLayer .topbar{background:#205b42}
+ #notif{background:#205b42;border-color:#7ca58a;border-radius:12px;box-shadow:0 6px 24px #143c3030}
+}

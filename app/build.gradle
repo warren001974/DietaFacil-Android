@@ -1,0 +1,8 @@
+plugins { id 'com.android.application' }
+android {
+ namespace 'es.dietafacil.paneles'
+ compileSdk 36
+ defaultConfig { applicationId 'es.dietafacil.paneles'; minSdk 26; targetSdk 36; versionCode 3; versionName '1.0.2' }
+ compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+dependencies { implementation 'androidx.webkit:webkit:1.12.1' }

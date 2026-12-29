@@ -1,0 +1,12 @@
+OK: Biblioteca disponible con perfil vacío; semana y compra bloqueadas
+OK: Acceso real a biblioteca desde el primer panel
+OK: No se puede saltar a configuración sin perfil
+OK: Perfil confirmado desbloquea objetivo y objetivo automático válido
+OK: Regreso a objetivo desde configuración
+OK: Dieta real activa semana, compra, guardar e imprimir
+OK: Atrás cierra detalle interno sin abandonar dieta
+OK: Biblioteca accesible después de generar
+OK: Regresar a la dieta desde biblioteca no la regenera
+OK: Cambiar modalidad invalida la semana antigua sin borrarla
+OK: Tipo de recetas se habilita al llegar al paso real
+11 pruebas de menú y navegación superadas
